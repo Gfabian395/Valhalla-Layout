@@ -1,0 +1,6 @@
+@import 'boxicons/css/boxicons.min.css';
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
